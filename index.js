@@ -1,1 +1,0 @@
-console.log('hello, world'); // prints message to console
